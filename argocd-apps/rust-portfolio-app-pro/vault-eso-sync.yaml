@@ -1,0 +1,16 @@
+apiVersion: external-secrets.io/v1beta1
+kind: ExternalSecret
+metadata:
+  name: rust-portfolio-secrets
+  namespace: target-production-apps
+spec:
+  refreshInterval: 15s
+  secretStoreRef:
+    name: vault-backend
+    kind: SecretStore
+  target:
+    name: rust-portfolio-secrets
+    creationPolicy: Owner
+  dataFrom:
+    - extract:
+        key: rust-portfolio-app
