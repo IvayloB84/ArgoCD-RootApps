@@ -6,13 +6,13 @@ metadata:
 spec:
   provider:
     vault:
-      server: "http://cluster.local"
+      server: "http://vault-service.default.svc.cluster.local:8200"
       path: "secret"
       version: "v2"
       auth:
         tokenSecretRef:
           name: "vault-dev-token"
-          key: "token"
+          key: "root-token"
 ---
 apiVersion: external-secrets.io/v1
 kind: ExternalSecret
