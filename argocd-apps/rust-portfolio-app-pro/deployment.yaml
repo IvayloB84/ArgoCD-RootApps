@@ -43,7 +43,7 @@ spec:
               value: "sqlite:///app/storage/production.sqlite3?mode=rwc"
           envFrom:
             - secretRef:
-                name: rust-portfolio-pro-secrets
+                name: rust-portfolio-secrets
           ports:
             - containerPort: 3000
               protocol: TCP
