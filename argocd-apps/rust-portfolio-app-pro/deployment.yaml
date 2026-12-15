@@ -32,7 +32,7 @@ spec:
               name: sqlite-storage
       containers:
         - name: rust-portfolio-app-pro
-          image: ghcr.io/ivaylob84/rust-portfolio-app-pro:cd1505eb2d1a423c78e167d574d2dce7d935455a
+          image: ghcr.io/ivaylob84/rust-portfolio-app-pro:01e6657eb520f0dd4dc5b036886823a8f2719116
           imagePullPolicy: Always
           env:
             - name: RUST_LOG
